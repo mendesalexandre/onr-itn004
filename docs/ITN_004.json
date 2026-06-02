@@ -1,0 +1,347 @@
+{
+  "documento": {
+    "tipo": "Instrução Técnica de Normalização",
+    "numero": "004",
+    "data": "29 de abril de 2026",
+    "emissor": "Operador Nacional do Sistema de Registro Eletrônico de Imóveis (ONR)",
+    "local": "Brasília-DF",
+    "assinante": "Juan Pablo Correa Gossweiler",
+    "ementa": "Dispõe sobre as especificações técnicas do SREI e institui a Lista Nacional de Atos do Sistema de Registro Eletrônico de Imóveis (LNA-SREI), para fins de implantação do registro eletrônico de imóveis em todo o território nacional, bem como para a interoperabilidade e integração com serviços notariais e registrais, mercado, instituições financeiras e com órgãos e entidades públicas."
+  },
+  "preambulo": {
+    "paragrafo_1": {
+      "pagina": 1,
+      "texto": "O OPERADOR NACIONAL DO SISTEMA DE REGISTRO ELETRÔNICO DE IMÓVEIS (ONR), no uso da atribuição que lhe confere o art. 76 da Lei Federal n. 13.465, de 2017, a Lei Federal n. 14.382, de 2022, o art. 228-I do Código Nacional de Normas da Corregedoria Nacional de Justiça do Conselho Nacional de Justiça - Foro Extrajudicial, instituído pelo Provimento n. 149, de 2023, do CNJ;"
+    }
+  },
+  "considerandos": [
+    {
+      "id": "considerando_1",
+      "pagina": 1,
+      "palavra_chave": "competência do Comitê de Normas Técnicas do ONR",
+      "texto": "CONSIDERANDO a competência do Comitê de Normas Técnicas do ONR para elaborar sugestões de Instruções Técnicas de Normalização (ITN) aplicáveis ao SREI para propiciar a operação segura do sistema, a interoperabilidade de dados e documentos e a longevidade de arquivos eletrônicos, como também a adaptação eletrônica dos requisitos jurídico-formais implicados nos serviços, visando garantir a autenticidade e segurança das operações realizadas com documentos informáticos, conforme art. 58 do Estatuto do ONR;"
+    },
+    {
+      "id": "considerando_2",
+      "pagina": 1,
+      "palavra_chave": "implantação do SREI e uniformidade terminológica",
+      "texto": "CONSIDERANDO que a implantação do Sistema de Registro Eletrônico de Imóveis (SREI), consoante previsto no art. 76, da Lei Federal n. 13.465, de 2017, requer uniformidade terminológica entre os atos e operações jurídicas, de modo a assegurar a interoperabilidade entre serviços notariais e registrais, instituições financeiras, mercado, órgãos e entidades públicas e sistemas correlatos;"
+    },
+    {
+      "id": "considerando_3",
+      "pagina": 2,
+      "palavra_chave": "Sistema Eletrônico dos Registros Públicos (Serp)",
+      "texto": "CONSIDERANDO que o Sistema Eletrônico dos Registros Públicos (Serp), instituído pela Lei Federal n. 14.382, de 2022, tem por objetivo viabilizar o registro público eletrônico dos atos e negócios jurídicos, reforçando a necessidade de implantação da escrituração eletrônica no âmbito dos Registros Públicos, com padrões que assegurem autenticidade, eficiência, segurança jurídica e interoperabilidade entre os sistemas envolvidos;"
+    },
+    {
+      "id": "considerando_4",
+      "pagina": 2,
+      "palavra_chave": "art. 1º § 3º Lei Federal n. 6.015/1973 - registros eletrônicos",
+      "texto": "CONSIDERANDO que o art. 1º, § 3º, da Lei Federal n. 6.015, de 1973, com redação dada pela Lei Federal n. 14.382, de 2022, determina que os registros sejam escriturados, publicizados e conservados em meio eletrônico, impondo a adoção de padrões tecnológicos uniformes para a escrituração registral, a indexação, a publicidade, a segurança e a conservação dos atos imobiliários;"
+    },
+    {
+      "id": "considerando_5",
+      "pagina": 2,
+      "palavra_chave": "art. 38 Lei Federal n. 11.977/2009 - documentos eletrônicos",
+      "texto": "CONSIDERANDO que o art. 38 da Lei Federal n. 11.977, de 2009, com a redação dada pela Lei Federal n. 14.382, de 2022, determina que os documentos eletrônicos expedidos pelos serviços de registros públicos atendam aos requisitos técnicos aplicáveis e que os serviços de recepção de títulos, e fornecimento de informações e certidões sejam disponibilizados em meio eletrônico, o que reforça a necessidade de modelos estruturados e padronizados de documentos eletrônicos no âmbito do SREI;"
+    },
+    {
+      "id": "considerando_6",
+      "pagina": 2,
+      "palavra_chave": "arquitetura geral de atos - Provimento n. 89/2019 CNJ",
+      "texto": "CONSIDERANDO a importância da especificação da arquitetura geral de atos e operações para fins de escrituração eletrônica, conforme dispõe o art. 10 do Provimento n. 89, de 2019, do CNJ, que estabelece parâmetros e rotinas operacionais essenciais à implantação do registro imobiliário eletrônico, incluindo a utilização de objetos estruturados de dados, a \"primeira qualificação eletrônica\", a anotação da situação jurídica atualizada do imóvel, o registro dos eventos relevantes do procedimento e a criação de matrículas eletrônicas compostas por dados extraíveis de forma automatizada;"
+    },
+    {
+      "id": "considerando_7",
+      "pagina": 2,
+      "palavra_chave": "padronização de estruturas de dados e modelos de escrituração",
+      "texto": "CONSIDERANDO que a efetiva implantação do SREI demanda a padronização das estruturas de dados e dos modelos genéricos de escrituração dos Livros nº 1 – Protocolo, nº 2 – Registro Geral e nº 3 – Registro Auxiliar, bem como do documento de situação jurídica do imóvel e de sua certidão, a fim de garantir a uniformidade da escrituração eletrônica e a interoperabilidade técnica entre os sistemas das serventias e os módulos integrantes do SREI;"
+    },
+    {
+      "id": "considerando_8",
+      "pagina": 3,
+      "palavra_chave": "art. 19 § 9º Lei Federal n. 6.015/1973 - certidão situação jurídica",
+      "texto": "CONSIDERANDO que o art. 19, § 9º, da Lei Federal n. 6.015, de 1973, determina que a certidão da situação jurídica atualizada do imóvel reúna, de forma completa e organizada, as informações vigentes do imóvel, além dos demais elementos necessários à comprovação da propriedade e à constituição ou transmissão de direitos reais, o que impõe a adoção de modelo eletrônico estruturado e padronizado capaz de consolidar essas informações de maneira uniforme, íntegra e interoperável no âmbito do SREI;"
+    },
+    {
+      "id": "considerando_9",
+      "pagina": 3,
+      "palavra_chave": "Comitê de Normas Técnicas do ONR e LSITEC",
+      "texto": "CONSIDERANDO o trabalho desenvolvido pelo Comitê de Normas Técnicas do ONR em conjunto com o Laboratório de Sistemas Integráveis Tecnológico (LSITEC), para definição dos documentos base de modelagem de dados, bem como um conjunto inicial de documentos estruturados para escrituração eletrônica do SREI, bem como dos atos, operações e seus respectivos efeitos na situação jurídica do imóvel;"
+    },
+    {
+      "id": "considerando_10",
+      "pagina": 3,
+      "palavra_chave": "complexidade e publicação gradual das especificações técnicas",
+      "texto": "CONSIDERANDO a complexidade e a abrangência do processo de implantação da escrituração eletrônica no âmbito do SREI, que recomenda a publicação gradual das especificações técnicas essenciais, de modo a facilitar a compreensão, a assimilação e a implementação uniforme dos padrões pelos oficiais de registro de imóveis, permitindo evolução progressiva, segura e controlada do modelo nacional;"
+    },
+    {
+      "id": "considerando_11",
+      "pagina": 3,
+      "palavra_chave": "padronização de nomes de atos - IERI-e e SIG-RI",
+      "texto": "CONSIDERANDO a importância da padronização de nome dos atos e de dados para a escrituração eletrônica como medida de padronização terminológica, técnica e estrutural na configuração dos sistemas de automação das serventias de registro de imóveis para atendimento do SREI, Inventário Estatístico Eletrônico do Registro de Imóveis (IERI-e) e para o encaminhamento eletrônico de dados ao SIG-RI, a respeito do § 1.º do art. 320-O do Provimento nº 149, de 2023, do CNJ;"
+    }
+  ],
+  "resolve": {
+    "pagina": 3,
+    "texto": "RESOLVE estabelecer a seguinte Instrução Técnica de Normalização (ITN):"
+  },
+  "capitulos": [
+    {
+      "id": "capitulo_1",
+      "numero": "I",
+      "titulo": "DAS DISPOSIÇÕES GERAIS",
+      "pagina": 4,
+      "artigos": [
+        {
+          "id": "art_1",
+          "numero": "1º",
+          "pagina": 4,
+          "caput": "Esta Instrução Técnica de Normalização (ITN) tem por objeto conferir publicidade técnica às especificações iniciais de modelagem de dados e de documentos eletrônicos estruturados do Sistema de Registro Eletrônico de Imóveis (SREI), que definem os padrões de escrituração eletrônica em todo o território nacional.",
+          "paragrafos": [
+            {
+              "id": "art_1_paragrafo_unico",
+              "tipo": "parágrafo único",
+              "texto": "Para os fins desta ITN, considera-se escrituração eletrônica a produção de atos e documentos registrais como documentos nato-digitais estruturados, padronizados de forma a assegurar a uniformidade das informações, a interoperabilidade entre sistemas e a automação dos processos registrais, com observância aos princípios da segurança jurídica, autenticidade, eficiência e interoperabilidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo_2",
+      "numero": "II",
+      "titulo": "DA LISTA NACIONAL DE ATOS E OPERAÇÕES JURÍDICAS DO SREI (LNA-SREI)",
+      "pagina": 4,
+      "artigos": [
+        {
+          "id": "art_2",
+          "numero": "2º",
+          "pagina": 4,
+          "caput": "Fica instituída a Lista Nacional de Atos do Sistema de Registro Eletrônico de Imóveis (LNA-SREI), constante do Anexo II desta ITN, com a finalidade de consolidar e padronizar a terminologia dos atos e operações jurídicas passíveis de registro ou averbação no âmbito do Registro de Imóveis.",
+          "paragrafos": [
+            {
+              "id": "art_2_paragrafo_unico",
+              "tipo": "parágrafo único",
+              "texto": "A LNA-SREI contempla as operações jurídicas existentes e admissíveis no âmbito do SREI, aprovadas pelo Comitê de Normas Técnicas do ONR (CNT-ONR), abrangendo os atos de registro e averbação reconhecidos pela legislação vigente, com efeitos sobre a titularidade e a situação jurídica do imóvel, e tem por finalidade promover a interoperabilidade semântica e técnica entre os sistemas dos ofícios de registro de imóveis e outros sistemas integrados ao SREI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo_3",
+      "numero": "III",
+      "titulo": "DAS ESPECIFICAÇÕES TÉCNICAS DO SREI",
+      "pagina": 4,
+      "artigos": [
+        {
+          "id": "art_3",
+          "numero": "3º",
+          "pagina": 5,
+          "caput": "Ficam aprovadas as especificações técnicas de modelagem de dados do SREI, constantes dos Anexos I a X desta ITN, que compreendem os seguintes conjuntos de documentos eletrônicos estruturados e documentos base de apoio:",
+          "incisos": [
+            {
+              "id": "art_3_inciso_1",
+              "numero": "I",
+              "texto": "Anexo I: Introdução ao conjunto de documentos da especificação técnica do SREI;"
+            },
+            {
+              "id": "art_3_inciso_2",
+              "numero": "II",
+              "texto": "Anexo II: Lista Nacional de Atos do Sistema de Registro Eletrônico de Imóveis (LNA-SREI);"
+            },
+            {
+              "id": "art_3_inciso_3",
+              "numero": "III",
+              "texto": "Anexo III: documentos base da especificação, compreendendo: notação, tipos de dados e estruturas; classe de objeto de dados de pessoa; classe de objeto de dados de imóvel; classes auxiliares gerais; e modelo geral de documento eletrônico de ato;"
+            },
+            {
+              "id": "art_3_inciso_4",
+              "numero": "IV",
+              "texto": "Anexo IV: modelos para Livro 1 – Protocolo, compreendendo: modelo de anotação eletrônica em Livro 1 – Protocolo e modelo documento eletrônico de controle diário de Livro 1 – Protocolo;"
+            },
+            {
+              "id": "art_3_inciso_5",
+              "numero": "V",
+              "texto": "Anexo V: modelos de documentos eletrônicos para atos em Livro 2 – Registro Geral, compreendendo, inicialmente: modelo de ato de abertura de matrícula; modelo de ato de transporte; modelo genérico de ato de transmissão de direitos reais, modelo genérico de ato de instituição de direitos reais, modelo genérico de ato de extinção de direitos reais; modelo genérico de ato de consolidação de direitos reais; modelo genérico de ato de ocorrência; modelo genérico de ato de ocorrência incidente sobre titularidade; modelo genérico de ato de constituição de relação entre pessoas naturais; modelo genérico de ato de alteração de relação entre pessoas naturais e modelo genérico de ato em Livro 2 – Registro Geral;"
+            },
+            {
+              "id": "art_3_inciso_6",
+              "numero": "VI",
+              "texto": "Anexo VI: modelos de documentos eletrônicos para atos do Livro 3 – Registro Auxiliar, compreendendo, inicialmente, o modelo genérico de ato em Livro 3 – Registro Auxiliar;"
+            },
+            {
+              "id": "art_3_inciso_7",
+              "numero": "VII",
+              "texto": "Anexo VII: modelo de documento eletrônico de situação jurídica do imóvel;"
+            },
+            {
+              "id": "art_3_inciso_8",
+              "numero": "VIII",
+              "texto": "Anexo VIII: modelo de documento eletrônico de certidão de situação jurídica do imóvel;"
+            },
+            {
+              "id": "art_3_inciso_9",
+              "numero": "IX",
+              "texto": "Anexo IX: modelo de documento eletrônico de nota de exigência de qualificação de título;"
+            },
+            {
+              "id": "art_3_inciso_10",
+              "numero": "X",
+              "texto": "Anexo X: modelo de documento eletrônico e de declaração de atos praticados e recibo de custas e emolumentos."
+            }
+          ],
+          "paragrafos": [
+            {
+              "id": "art_3_paragrafo_unico",
+              "tipo": "parágrafo único",
+              "texto": "Os documentos base referidos no inciso III deste artigo incluem as especificações sobre notação, tipos e estruturas de dados, bem como as classes de objetos de dados referenciadas pelas demais especificações da escrituração eletrônica, em especial:",
+              "alineas": [
+                {
+                  "id": "art_3_pu_alinea_a",
+                  "letra": "a",
+                  "texto": "notação, tipos de dados e estruturas, incluindo a observância de padrões legais e nacionais, como o Código Nacional da Matrícula (CNM), previsto no art. 235-A da Lei Federal n. 6.015, de 1973, e número de solicitação no Sistema Eletrônico dos Registros Públicos (SERP);"
+                },
+                {
+                  "id": "art_3_pu_alinea_b",
+                  "letra": "b",
+                  "texto": "modelagem das classes de objetos de dados de pessoa, voltadas à identificação e qualificação de pessoas físicas e jurídicas, conforme o art. 10, V, do Provimento nº 89, de 2019, do CNJ;"
+                },
+                {
+                  "id": "art_3_pu_alinea_c",
+                  "letra": "c",
+                  "texto": "modelagem das classes de objetos de dados de imóvel, relacionadas à identificação e caracterização do imóvel, conforme o art. 10, V, do Provimento nº 89, de 2019, do CNJ;"
+                },
+                {
+                  "id": "art_3_pu_alinea_d",
+                  "letra": "d",
+                  "texto": "classes auxiliares gerais, utilizadas transversalmente para compor os diversos documentos da escrituração eletrônica;"
+                },
+                {
+                  "id": "art_3_pu_alinea_e",
+                  "letra": "e",
+                  "texto": "modelo geral do ato, que descreve as classes de objetos de dados relacionadas à especificação dos dados base, comuns a todos os atos praticados em matrícula (Livro 2 – Registro Geral) e em registro auxiliar (Livro 3 – Registro Auxiliar)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art_4",
+          "numero": "4º",
+          "pagina": 6,
+          "caput": "As especificações técnicas de que tratam esta ITN permitem compor os seguintes documentos e artefatos eletrônicos estruturados do SREI:",
+          "incisos": [
+            {
+              "id": "art_4_inciso_1",
+              "numero": "I",
+              "texto": "anotação eletrônica em Livro 1 – Protocolo;"
+            },
+            {
+              "id": "art_4_inciso_2",
+              "numero": "II",
+              "texto": "documento eletrônico de controle diário de Livro 1 – Protocolo;"
+            },
+            {
+              "id": "art_4_inciso_3",
+              "numero": "III",
+              "texto": "documento eletrônico de ato em Livro 2 – Registro Geral;"
+            },
+            {
+              "id": "art_4_inciso_4",
+              "numero": "IV",
+              "texto": "documento eletrônico de ato em Livro 3 – Registro Auxiliar;"
+            },
+            {
+              "id": "art_4_inciso_5",
+              "numero": "V",
+              "texto": "documento eletrônico de situação jurídica do imóvel;"
+            },
+            {
+              "id": "art_4_inciso_6",
+              "numero": "VI",
+              "texto": "certidão eletrônica da situação jurídica do imóvel;"
+            },
+            {
+              "id": "art_4_inciso_7",
+              "numero": "VII",
+              "texto": "documento eletrônico de nota de exigência de qualificação de título."
+            },
+            {
+              "id": "art_4_inciso_8",
+              "numero": "VIII",
+              "texto": "documento eletrônico de declaração de atos praticados e recibo de custas e emolumentos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo_4",
+      "numero": "IV",
+      "titulo": "DA PROTEÇÃO DE DADOS PESSOAIS",
+      "pagina": 7,
+      "artigos": [
+        {
+          "id": "art_5",
+          "numero": "5º",
+          "pagina": 7,
+          "caput": "A modelagem de dados, os documentos eletrônicos estruturados e os artefatos eletrônicos de que trata esta Instrução Técnica de Normalização observarão as disposições da Lei Federal nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), e a regulamentação do Conselho Nacional de Justiça aplicável à proteção de dados pessoais nas serventias de registro de imóveis.",
+          "paragrafos": [
+            {
+              "id": "art_5_paragrafo_unico",
+              "tipo": "parágrafo único",
+              "texto": "Os sistemas de automação das serventias de registro de imóveis ITN deverão adotar medidas de segurança, técnicas e administrativas aptas a proteger os dados pessoais, nos termos do art. 46 da Lei Federal nº 13.709, de 2018, observados os padrões mínimos de tecnologia da informação e segurança da informação estabelecidos pelo Conselho Nacional de Justiça."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo_5",
+      "numero": "V",
+      "titulo": "DAS DISPOSIÇÕES FINAIS",
+      "pagina": 8,
+      "artigos": [
+        {
+          "id": "art_6",
+          "numero": "6º",
+          "pagina": 8,
+          "caput": "As especificações técnicas aprovadas por esta ITN poderão ser progressivamente ampliadas, revisadas e detalhadas por novas versões, expedidas pelo ONR, à medida que novos modelos de atos e documentos eletrônicos estruturados sejam desenvolvidos e aprovados, podendo o CNT-ONR, alternativamente, expedir ITN suplementar quando a matéria assim o exigir."
+        },
+        {
+          "id": "art_7",
+          "numero": "7º",
+          "pagina": 8,
+          "caput": "Esta ITN será gerenciada mediante controle de versionamento, com numeração sequencial e registro de histórico das alterações realizadas.",
+          "paragrafos": [
+            {
+              "id": "art_7_paragrafo_unico",
+              "tipo": "parágrafo único",
+              "texto": "Cada nova versão deverá ser publicada no RI Digital, indicando sua data de entrada em vigor e a descrição das alterações implementadas."
+            }
+          ]
+        },
+        {
+          "id": "art_8",
+          "numero": "8º",
+          "pagina": 8,
+          "caput": "Esta Instrução Técnica de Normalização entra em vigor na data de sua publicação no RI Digital/SAEC."
+        }
+      ]
+    }
+  ],
+  "anexos_referenciados": [
+    { "numero": "I", "descricao": "Introdução ao conjunto de documentos da especificação técnica do SREI" },
+    { "numero": "II", "descricao": "Lista Nacional de Atos do Sistema de Registro Eletrônico de Imóveis (LNA-SREI)" },
+    { "numero": "III", "descricao": "Documentos base da especificação: notação, tipos de dados, estruturas, classes de objetos de dados de pessoa e imóvel, classes auxiliares gerais e modelo geral de documento eletrônico de ato" },
+    { "numero": "IV", "descricao": "Modelos para Livro 1 – Protocolo" },
+    { "numero": "V", "descricao": "Modelos de documentos eletrônicos para atos em Livro 2 – Registro Geral" },
+    { "numero": "VI", "descricao": "Modelos de documentos eletrônicos para atos do Livro 3 – Registro Auxiliar" },
+    { "numero": "VII", "descricao": "Modelo de documento eletrônico de situação jurídica do imóvel" },
+    { "numero": "VIII", "descricao": "Modelo de documento eletrônico de certidão de situação jurídica do imóvel" },
+    { "numero": "IX", "descricao": "Modelo de documento eletrônico de nota de exigência de qualificação de título" },
+    { "numero": "X", "descricao": "Modelo de documento eletrônico e de declaração de atos praticados e recibo de custas e emolumentos" }
+  ]
+}
